@@ -23,3 +23,6 @@ Welcome to the NoDoubt wiki!<br>
 추후 추가함
 ## 5. 디자인 컨셉<br>
 잔디밭 텍스쳐의 배경과 흙 발판의 디자인과, 우주 텍스쳐 배경과 우주정거장 발판의 디자인 중 하나를 고려하고 있다.
+## 6. UI 단계<br>
+![Alt text](https://github.com/Team-QSS/NoDoubt/blob/master/Desktop/Programming/QSS/res/UI%20Level.png "Optional title")
+
