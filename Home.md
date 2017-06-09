@@ -25,3 +25,8 @@ Welcome to the NoDoubt wiki!<br>
 잔디밭 텍스쳐의 배경과 흙 발판의 디자인과, 우주 텍스쳐 배경과 우주정거장 발판의 디자인 중 하나를 고려하고 있다.
 ## 5. UI 단계<br>
 ![Alt text](https://github.com/Team-QSS/NoDoubt/blob/master/res/wiki/UI%20Level.png)
+
+![Alt text](https://github.com/Team-QSS/NoDoubt/blob/master/res/wiki/NodoubtUsecase.png)
+
+## 6. 게임 진행 순서도
+![Alt text](https://github.com/Team-QSS/NoDoubt/blob/master/res/wiki/NoDoubt_Seq.png)
