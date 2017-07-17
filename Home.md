@@ -31,7 +31,3 @@ Welcome to the NoDoubt wiki!<br>
 
 ## 6. 게임 진행 순서도
 ![Alt text](https://github.com/Team-QSS/NoDoubt/blob/master/res/wiki/NoDoubt_Seq.png)
-<br>
-<br>
-## 7. 주사위 애니메이션
-([주령구](https://github.com/Team-QSS/NoDoubt/blob/master/res/wiki/a.avi))
