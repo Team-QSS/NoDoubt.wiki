@@ -34,4 +34,4 @@ Welcome to the NoDoubt wiki!<br>
 <br>
 <br>
 ## 7. 주사위 애니메이션
-![Alt text](https://github.com/Team-QSS/NoDoubt/blob/master/res/wiki/a.avi)
+([주령구](https://github.com/Team-QSS/NoDoubt/blob/master/res/wiki/a.avi))
